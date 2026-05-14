@@ -1,0 +1,2 @@
+# dias
+dias static wordpress
